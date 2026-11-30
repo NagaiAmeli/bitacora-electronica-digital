@@ -1,6 +1,9 @@
 Drive con el video
 https://drive.google.com/file/d/17biSaH7FlvwXgt_kthkt-W7RfwQwHQrP/view?usp=sharing
 
+![frase](imagenes/Capturadepantalla2026-11-29235626.png)
+
+
 
 
 
