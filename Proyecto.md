@@ -5,7 +5,7 @@ Se usará un Sensor de distancia por ToF VL53L0X y configurándolo para tener un
 
 ### Concepto
 La idea trata sobre el daño inherente en la proximidad corporal al ambiente. En otras palabras, aunque no queramos intervenir nuestra existencia misma provoca cambios y produce daños o intervenciones. La proximidad a la planta enciende el mecanismo que provoca una acción que no necesariamente es una decisión, el cual pone en peligro inminente a la planta, siempre dando en cuenta la tensión entre la naturaleza y el individuo.
-Durante el proceso de acercamiento se transforma de un acto desde el acercamiento a la decisión de seguir acercándose, con una oscilación entre un peligro inminente hacia la planta que puede o no ser. Asimismo la planta elegida es una monstera adasonii en etapa de crecimiento temprano, pues el efecto visual de la planta, aunque esta es preferible para el cuidado de principiantes, contiene espacios negativos que demuestran una configuración con ausencias, como si le faltara algo y en la acción del proyecto le podemos arrebatar aún más a este ser, pues pasa de ser una simple planta a una representación de vida con la que podemos convivir, teniendo como costo una lesión inherente. 
+Durante el proceso de acercamiento se transforma de un acto desde el acercamiento a la decisión de seguir acercándose, con una oscilación entre un peligro inminente hacia la planta que puede o no ser. Asimismo la planta elegida como primera prioridad es una monstera adasonii (aunque está en boga por disponibilidad y tamaño en relación al florero)  en etapa de crecimiento temprano, pues el efecto visual de la planta, aunque esta es preferible para el cuidado de principiantes, contiene espacios negativos que demuestran una configuración con ausencias, como si le faltara algo y en la acción del proyecto le podemos arrebatar aún más a este ser, pues pasa de ser una simple planta a una representación de vida con la que podemos convivir, teniendo como costo una lesión inherente. 
 ### diagrama
 
 ![diagrama](imagenes/SSS.jpg)
@@ -44,12 +44,12 @@ USB a computador
 
 
 ### elementos de la obra
-El florero con la planta colgado
-La caja con el arduino, idealmente colgado abajo
-arduino con sensor y servomotor
+1. El florero con la planta colgado
+2. La caja con el arduino, idealmente colgado abajo
+3. arduino con sensor y servomotor
 
 ### Materiales
-Florero-tierra-planta
-Hilo de pescar
-Caja -revisar si hay alguna hecha o ver si hacerla de 0
+1. Florero-tierra-planta
+2. Hilo de pescar
+3. Caja -revisar si hay alguna hecha o ver si hacerla de 0
 alambre
