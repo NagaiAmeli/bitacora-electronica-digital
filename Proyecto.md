@@ -26,19 +26,23 @@ milisegundos
 Esquema de arduino
 Descripción
 1. Sensor desde la protoboard al arduino
-2. VIN a 5V
-3. GND a GND
-4. SCL a A4
-5. SDA a A5
+2. VIN a 5V de arduino
+3. GND a GND arduino
+4. SCL a A5 arduino
+5. SDA a A4 arduino
 
 Servomotor
-1. Naranjo a 9 del arduino
-2. Rojo a protoboard a fila 5V
-3. cable marron a protoboard a Fila GND
+1. Naranjo a 9 del arduino 
+2. Rojo a protoboard a fila 5V primera fila positiva octavo puesto
+3. cable marron a protoboard a Fila GND ultima fila negativa octavo puesto
 
-Transformador enchufado
-1. rojo positivo a protoboard fila 5V
-2. azul negativo a protoboard fila GND
+Transformador enchufado 5v
+1. rojo positivo a protoboard fila 5V primera fila positiva tercer puesto
+2. azul negativo a protoboard fila GND ultima negativa tercer puesto
+
+   Arduino
+   
+   1. segundo GND a protoboard ultima fila negativa puesto 24
 
 USB a computador
 
