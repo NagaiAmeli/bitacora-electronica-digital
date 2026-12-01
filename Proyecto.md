@@ -1,23 +1,24 @@
 # Proyecto
 
-### descripción
+### Descripción
 Se usará un Sensor de distancia por ToF VL53L0X y configurándolo para tener una cercanía específica que activará un servomotor de 180 grados (Servomotor Mg995 Tower Pro) al que se le conecta un alambre estable más otro de alambre tensado en distinta dirección similar a una aguja pues cuenta con filo (que se confeccionó a mano) el cual  girará y chocará suavemente contra un recipiente de vidrio (Un florero) que alberga una planta en crecimiento.
 
 ### Concepto
 La idea trata sobre el daño inherente en la proximidad corporal al ambiente. En otras palabras, aunque no queramos intervenir nuestra existencia misma provoca cambios y produce daños o intervenciones. La proximidad a la planta enciende el mecanismo que provoca una acción que no necesariamente es una decisión, el cual pone en peligro inminente a la planta, siempre dando en cuenta la tensión entre la naturaleza y el individuo.
 Durante el proceso de acercamiento se transforma de un acto desde el acercamiento a la decisión de seguir acercándose, con una oscilación entre un peligro inminente hacia la planta que puede o no ser. Asimismo la planta elegida como primera prioridad es una monstera adasonii (aunque está en boga por disponibilidad y tamaño en relación al florero)  en etapa de crecimiento temprano, pues el efecto visual de la planta, aunque esta es preferible para el cuidado de principiantes, contiene espacios negativos que demuestran una configuración con ausencias, como si le faltara algo y en la acción del proyecto le podemos arrebatar aún más a este ser, pues pasa de ser una simple planta a una representación de vida con la que podemos convivir, teniendo como costo una lesión inherente. 
 
-### diagrama
+### Diagrama
 
 ![diagrama](imagenes/SSS.jpg)
 
 Lo importante del movimiento es la tensión, que pasa de moverse frente a una cercanía que desconoce el efecto del servomotor sobre la planta, pero que luego para a ser una voluntad o curiosidad en saber lo que sucede, poniendo en peligro a la planta.
 
 #### importante para el codigo
-las constantes
-acciones= int
-las posibilidades 
-milisegundos
+1. las constantes
+2. acciones= int
+3. las posibilidades = if
+4. casos posibles
+5. milisegundos
 
 ### boceto inicial
 
@@ -74,7 +75,7 @@ calcular área que puede ocupar arduino junto protoboard y sensor, para pensar e
 8. punta de diamante (19990)
 
   ### Planta y florero
-  - El alto del florero es de 25 centímetros y su diámetro es de 10 centímetros. La tierra puede ser una mezcla preparada o solo fibra de coco por motivos estéticos y la planta elegida como primera opción es la Monstera Adasonii, aunque alguna similar de crecimiento incial puede ser elegida según disponibilidad.
+  - El alto del florero es de 25 centímetros y su diámetro es de 10 centímetros. La tierra puede ser una mezcla preparada o solo fibra de coco por motivos estéticos y la planta elegida como primera opción es la Monstera Adasonii, aunque alguna similar de crecimiento incial puede ser elegida según disponibilidad, tal como una pothus u otra monstera. El requerimiento básico es el crecimiento incial y que sea verde con hojas. *no cactus ni musgos*
   - ver cantidad de tierra
   - regar o no la planta, rociar para efecto visual.
   - ver cantidad de orificios y nudos que sean efectivos para la acción de colgar.
