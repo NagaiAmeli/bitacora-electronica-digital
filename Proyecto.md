@@ -6,9 +6,12 @@ Se usará un Sensor de distancia por ToF VL53L0X y configurándolo para tener un
 ### Concepto
 La idea trata sobre el daño inherente en la proximidad corporal al ambiente. En otras palabras, aunque no queramos intervenir nuestra existencia misma provoca cambios y produce daños o intervenciones. La proximidad a la planta enciende el mecanismo que provoca una acción que no necesariamente es una decisión, el cual pone en peligro inminente a la planta, siempre dando en cuenta la tensión entre la naturaleza y el individuo.
 Durante el proceso de acercamiento se transforma de un acto desde el acercamiento a la decisión de seguir acercándose, con una oscilación entre un peligro inminente hacia la planta que puede o no ser. Asimismo la planta elegida como primera prioridad es una monstera adasonii (aunque está en boga por disponibilidad y tamaño en relación al florero)  en etapa de crecimiento temprano, pues el efecto visual de la planta, aunque esta es preferible para el cuidado de principiantes, contiene espacios negativos que demuestran una configuración con ausencias, como si le faltara algo y en la acción del proyecto le podemos arrebatar aún más a este ser, pues pasa de ser una simple planta a una representación de vida con la que podemos convivir, teniendo como costo una lesión inherente. 
+
 ### diagrama
 
 ![diagrama](imagenes/SSS.jpg)
+
+Lo importante del movimiento es la tensión, que pasa de moverse frente a una cercanía que desconoce el efecto del servomotor sobre la planta, pero que luego para a ser una voluntad o curiosidad en saber lo que sucede, poniendo en peligro a la planta.
 
 #### importante para el codigo
 las constantes
@@ -50,16 +53,40 @@ USB a computador
 
 CAMBIO EN EL SENSOR
 cambiar las conexiones del sensor no desde la protoboard para el montaje sino que usando cables hembra conectar a las conexiones soldadas de forma directa al arduino para tener más opción de movimiento del sensor para el montaje
+
 ![opción 2](imagenes/IMG_9507.PNG)
 
 
 ### elementos de la obra
-1. El florero con la planta colgado
+1. El florero con la planta colgado, 
 2. La caja con el arduino, idealmente colgado abajo
 3. arduino con sensor y servomotor
+calcular área que puede ocupar arduino junto protoboard y sensor, para pensar en medidas de la caja/pilar que los esconderán
 
 ### Materiales
-1. Florero-tierra-planta
+1. Florero-tierra-planta (florero 5990,  tierra con disponibilidad con anterioridad, planta 10000 aproximado)
 2. Hilo de pescar
 3. Caja -revisar si hay alguna hecha o ver si hacerla de 0
-alambre
+4. alambre tensado (disponible)
+5. alambres con filo (disponible)
+6. Set para soldar (disponible)
+7. dremel (disponible)
+8. punta de diamante (19990)
+
+  ### Planta y florero
+  - El alto del florero es de 25 centímetros y su diámetro es de 10 centímetros. La tierra puede ser una mezcla preparada o solo fibra de coco por motivos estéticos y la planta elegida como primera opción es la Monstera Adasonii, aunque alguna similar de crecimiento incial puede ser elegida según disponibilidad.
+  - ver cantidad de tierra
+  - regar o no la planta, rociar para efecto visual.
+  - ver cantidad de orificios y nudos que sean efectivos para la acción de colgar.
+### el golpe y su punta
+El golpe debe causar tensión, ver opciones por el alambre tensado y las puntas afiladas, más la soldadura de ambos.
+Ver cómo unir al servomotor de forma efectiva, es decir sin la capacidad de soltarse o doblarse.
+
+### Problema de montaje principal
+- ¿Cómo montar el arduino de forma que el sensor cumpla su función en dirección y no se vea tanto el arduino como la protoboard?
+- ¿En qué altura cada elemento?
+- Ejecución de los orificios en el vidrio del florero
+- Conseguir la planta elegida
+
+### Mayor problema actual
+Caja que debe esconder el arduino, la protoboard, mostrar tenuemente el servomotor y tener una salida para el sensor)
