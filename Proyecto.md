@@ -46,6 +46,12 @@ Transformador enchufado 5v
 
 USB a computador
 
+![opción inicial de orden](imagenes/IMG_9506.PNG)
+
+CAMBIO EN EL SENSOR
+cambiar las conexiones del sensor no desde la protoboard para el montaje sino que usando cables hembra conectar a las conexiones soldadas de forma directa al arduino para tener más opción de movimiento del sensor para el montaje
+![opción 2](imagenes/IMG_9507.PNG)
+
 
 ### elementos de la obra
 1. El florero con la planta colgado
