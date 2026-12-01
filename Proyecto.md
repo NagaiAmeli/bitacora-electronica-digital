@@ -91,3 +91,6 @@ Ver cómo unir al servomotor de forma efectiva, es decir sin la capacidad de sol
 
 ### Mayor problema actual
 Caja que debe esconder el arduino, la protoboard, mostrar tenuemente el servomotor y tener una salida para el sensor)
+
+### Solo en caso de existir mayor tiempo
+Integrar un buzzer pasivo que advierta el peligro de acercarse!
