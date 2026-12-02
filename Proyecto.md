@@ -102,5 +102,5 @@ Con una broca diamantada esférica de 1/8" para dremel, se perforaron cuatro ori
 
 ## actualización
 Se usaron cables hembra/macho para separar de la protoboard el sensor. Su prueba funcionó, pero su lectura dentro de mi habitación se redujo a 970 milímetros como máximos, cambiando el diagrama elegido para mejorar el proyecto. Existe la posibilidad de que el rango en la sala de montaje aumente.
-
-
+### actualización 2
+el servomotor necesita tanto del transformador como de la conexión usb del arduino al computador para funcionar en conjunto al sensor, el sensor por sí solo funciona y hace las lecturas de los casos (diagrama de flujo). 
