@@ -73,6 +73,7 @@ calcular área que puede ocupar arduino junto protoboard y sensor, para pensar e
 6. Set para soldar (disponible)
 7. dremel (disponible)
 8. punta de diamante (19990)
+9. Cable macho/hembra
 
   ### Planta y florero
   - El alto del florero es de 25 centímetros y su diámetro es de 10 centímetros. La tierra puede ser una mezcla preparada o solo fibra de coco por motivos estéticos y la planta elegida como primera opción es la Monstera Adasonii, aunque alguna similar de crecimiento incial puede ser elegida según disponibilidad, tal como una pothus u otra monstera. El requerimiento básico es el crecimiento incial y que sea verde con hojas. *no cactus ni musgos*
@@ -98,4 +99,8 @@ Integrar un buzzer pasivo que advierta el peligro de acercarse!
 
 ### orificios con broca
 Con una broca diamantada esférica de 1/8" para dremel, se perforaron cuatro orificios para colgar el florero, aunque existen detalles pues la punta se corrió en ocasiones fuera del orificio en proceso por la rapidez del dremel, que no se podía bajar.
+
+## actualización
+Se usaron cables hembra/macho para separar de la protoboard el sensor. Su prueba funcionó, pero su lectura dentro de mi habitación se redujo a 970 milímetros como máximos, cambiando el diagrama elegido para mejorar el proyecto. Existe la posibilidad de que el rango en la sala de montaje aumente.
+
 
