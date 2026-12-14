@@ -112,7 +112,7 @@ En el montaje me ayudaron Oliver, sosteniendo cables y el arduino, Roxanna acomp
 
 #### La obra, Matar a una planta
 
-![Obra primera foto](imagenes/IMG_20261209_182857 - Editada.jpg)
+![Obra primera foto](imagenes/IMG_20261209_182857-Editada.jpg)
 
 
 
