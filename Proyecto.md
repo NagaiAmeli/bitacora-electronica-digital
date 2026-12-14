@@ -112,7 +112,9 @@ En el montaje me ayudaron Oliver, sosteniendo cables y el arduino, Roxanna acomp
 
 #### La obra, Matar a una planta
 
-![Obra primera foto](imagenes/IMG_20261209_182857-Editada.jpg) 
+![Obra primera foto](imagenes/IMG_20261209_182857-Editada.jpg)
+
+
 
 La obra trata sobre el daño que pasa de ser indirecto a voluntario, el diagrama de flujo aplicado al sensor no refiere a un acercamiento fluido y gradual que activa de aquel manera al servomotor, sino más bien a un ritmo inesperado. El diagrama cambió del mostrado inicialmente pues el rango de 120cm fue limitado a 97 cm como máxima lectura del sensor. 
 ![Diagrama flujo 2](imagenes/Dia2.png)
