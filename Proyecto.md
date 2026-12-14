@@ -104,3 +104,18 @@ Con una broca diamantada esférica de 1/8" para dremel, se perforaron cuatro ori
 Se usaron cables hembra/macho para separar de la protoboard el sensor. Su prueba funcionó, pero su lectura dentro de mi habitación se redujo a 970 milímetros como máximos, cambiando el diagrama elegido para mejorar el proyecto. Existe la posibilidad de que el rango en la sala de montaje aumente.
 ### actualización 2
 el servomotor necesita tanto del transformador como de la conexión usb del arduino al computador para funcionar en conjunto al sensor, el sensor por sí solo funciona y hace las lecturas de los casos (diagrama de flujo). 
+
+## Entrega examen
+
+El examen fue montado con varias complicaciones durante el proceso, aunque el arduino junto al sensor y servomotor funcionó sin problemas exceptuando que se soltaran cables de vez en vez y faltase en cierto punto el cable GND a GND. En lo que respecta al soporte de acrílico para sostener el arduino y el resto, fue armado con la complejidad de nunca haber usado acrilico y cambiando el diseño para usar la menor cantidad del material por temas de peso y eficiencia para que los cables del transformador no se vieran limitados. Por otro lado, el pegamento usado fue el incorrecto y eso causó manchas de pegamento por toda el ensamblaje. Además, para causar una coherencia y no dejar flotando por completo en la transparencia del acrílico se colocó tierra (hummus de lombriz) en la plataforma. Inicialmente la protoboard y el arduino estarían apoyados en la tierra pero al final se usó cinta de doble contacto para dejarlos en una pared de la plataforma. La tierra causó una mayor inclinación hacia el piso y el servomotor junto al alambre no fueron capaces de chocar con la planta, lo que personalmente encuentro que fue el error definitivo en la obra. 
+En el montaje me ayudaron Oliver, sosteniendo cables y el arduino, Roxanna acompañándome cuando no me di cuenta de la ausencia del GND a GND y los cables sueltos, Josefina con su tijera y cinta doble faz y Nicole en mover las mesas para el montaje. Nico me ayudó la ocasión anterior ofreciéndome un transformador.
+
+#### La obra, Matar a una planta
+
+![Obra primera foto](imagenes/IMG_20261209_182857-Editada.jpg) 
+
+La obra trata sobre el daño que pasa de ser indirecto a voluntario, el diagrama de flujo aplicado al sensor no refiere a un acercamiento fluido y gradual que activa de aquel manera al servomotor, sino más bien a un ritmo inesperado. El diagrama cambió del mostrado inicialmente pues el rango de 120cm fue limitado a 97 cm como máxima lectura del sensor. 
+![Diagrama flujo 2](imagenes/Dia2.png)
+
+
+
